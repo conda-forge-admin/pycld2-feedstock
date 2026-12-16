@@ -16,7 +16,7 @@ source:
 
 build:
   number: 2
-  skip: win, python_impl == 'pypy'
+  skip: win
 
 requirements:
   build:
