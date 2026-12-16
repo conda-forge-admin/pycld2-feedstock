@@ -44,10 +44,10 @@ index ef993f1..15baeaf 100755
 +    extra_compile_args=compile_args,
 +)
 +if platform.system() == "Darwin":
-+    kwargs["extra_compile_args"] = ["-std=c++11", "-stdlib=libc++"]
++    kwargs["extra_compile_args"] = ["-std=c++11", "-stdlib=libc++", "-Wno-narrowing"]
 +    kwargs["extra_link_args"] = ['-stdlib=libc++']
 +else:
-+    kwargs["extra_compile_args"] = ["-std=c++11"]
++    kwargs["extra_compile_args"] = ["-std=c++11", "-Wno-narrowing"]
 +
  module = setuptools.Extension(
      # First arg (name) is the full name of the extension, including
